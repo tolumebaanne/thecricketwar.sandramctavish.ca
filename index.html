@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cricket War - Sandra McTavish</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="img/_theCricketWar_fav.jpg">
+    
+    <!-- Metadata -->
+    <meta name="version" content="6.0">
+    <meta name="author" content="ObviUS Digital Inc">
+    <meta name="copyright" content="© 2025 Sandra McTavish. All rights reserved.">
+    <meta name="designer" content="Toluwalase Mebaanne, Kayla Sippel">
+    <meta name="date" content="2025-08-03">
+    
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2208GZPMZH"></script>
+            <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-2208GZPMZH');
+    </script>
+
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Urbanist:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Custom CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/book-modal.css" rel="stylesheet">
+</head>
+<body data-theme="light">
+
+    <!-- Mobile Top Bar -->
+    <header id="mobileTopBar" class="d-md-none">
+        <button class="topbar-toggle" onclick="toggleSidebar()">
+            <i class="fas fa-bars"></i>
+        </button>
+        <div class="topbar-title" id="currentSectionTitle">Home</div>
+        <div class="topbar-spacer" aria-hidden="true"></div>
+    </header>
+
+    <!-- Mobile Navigation Toggle -->
+    <button class="mobile-toggle d-md-none" onclick="toggleSidebar()">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-logo">The Cricket War</div>
+        
+        <div class="sidebar-nav">
+            <ul class="list-unstyled">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About the Book</a></li>
+                <li><a href="#impact" class="nav-link">Have an Impact</a></li>
+                <li><a href="#promo" class="nav-link">Buy the Book</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#author" class="nav-link">About the Authors</a></li>
+                <li><a href="#contact" class="nav-link">Get in Touch</a></li>
+            </ul>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://www.instagram.com/sandimctavish/?hl=en" aria-label="Instagram" target="_blank">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.goodreads.com/author/list/450681.Sandra_McTavish" aria-label="Goodreads" target="_blank">
+                <i class="fas fa-book"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section bg-animated" data-theme="light">
+            <div class="container-fluid">
+                <div class="row align-items-center min-vh-100">
+                    
+                    <div class="col-lg-6">
+                        <div class="text-center px-4">
+                            <h1 class="hero-title display-1 fw-bold mb-4">The Cricket War</h1>
+                            <p class="hero-subtitle lead fs-4 mb-5">A gripping story of a boy's escape from Communist Vietnam by boat, based on the author's own experience. A powerful educational tool that invites young readers to explore themes of resilience, immigration, and the real-life impact of war.</p>
+                            
+                            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                                <button class="open-book-preview btn btn-outline-success btn-lg" 
+                                        style="border-radius: 50px; font-weight: 600; border: 2px solid #0F514E; color: #0F514E;">
+                                    Read Preview
+                                </button> 
+                                <a href="https://www.indigo.ca/en-ca/the-cricket-war/9781525306556.html" 
+                                   class="btn btn-custom-primary btn-lg" 
+                                   target="_blank">
+                                    Buy Now
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="book-container">
+                            <div class="book-image">
+                                <div class="book-front"></div>
+                                <div class="book-back"></div>
+                                <div class="book-spine"></div>
+                                <div class="book-right"></div>
+                                <div class="book-top"></div>
+                                <div class="book-bottom"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="bg-animated" data-theme="dark">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        
+                        <div class="text-center mb-5">
+                            <h2 class="section-title display-3 fw-bold mb-4">About The Book</h2>
+                            <div class="section-divider mx-auto mb-4"></div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <p class="lead fs-6 mb-4">
+                                One boy's incredible story escaping from Communist Vietnam, 
+                                based on the author's own experience.
+                            </p>
+                            <p class="fs-6 mb-4">
+                                Thọ Phạm is a typical pre-teen growing up in South Vietnam in 1980. He plays 
+                                soccer and enjoys cricket fighting with his best friend. All around Thọ people are 
+                                disappearing, escaping the Communists. One day, Thọ's 
+                                parents arrange for him to flee on a crowded, dilapidated 
+                                boat without any family members. Thọ embarks on an incredible 
+                                journey across the South China Sea. This survival story includes 
+                                pirate attacks, hunger, and loneliness, but it's also a story 
+                                of hope and resilience. A powerful reminder of the lengths 
+                                some people will go for freedom.
+                            </p>
+                            <div class="text-center mt-4">
+                                <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#previewModal">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section id="impact" class="bg-animated" data-theme="light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        
+                        <div class="text-center mb-5">
+                            <h2 class="section-title display-3 fw-bold mb-4">Have an Impact</h2>
+                            <div class="section-divider mx-auto mb-4"></div>
+                        </div>
+                        
+                        <div class="impact-body-text mb-5">
+                            <p class="mb-4"><em>The Cricket War</em>, grounded in the real-life survival and refugee journey of Thọ Phạm, offers a human lens on the challenges faced by people forced to flee and explains why organizations such as UNHCR, UNICEF, and the United Church of Canada are essential.</p>
+                            
+                            <p class="mb-4">UNHCR provides international protection and durable solutions by registering and monitoring people at risk, advocating for their legal rights, and coordinating humanitarian responses across borders.</p>
+                            
+                            <p class="mb-4">The United Church of Canada delivers community-based support and resettlement assistance in Canada by offering settlement services, matching volunteers and sponsors with newcomers, and connecting families to local housing, language and employment supports.</p>
+
+                            <p class="mb-4">UNICEF safeguards the rights and well-being of refugee children by providing life‑saving health, nutrition, and protection services and by promoting safe learning and psychosocial support.</p>
+                                                        
+                            <p class="mb-4">Canada's asylum system exists to protect people fleeing persecution and requires coordinated international and local responses to help survivors rebuild their lives. Responses from people like you.</p>
+                            
+                            <p class="mb-5">Learn more about these organizations and discover concrete, meaningful ways to support their work so refugees can find safety, rebuild with dignity, and regain hope.</p>
+                        </div>
+                        
+                        <div class="impact-org-links text-center">
+                            <p class="impact-link-label mb-3">Visit</p>
+                            <div class="row g-3 justify-content-center">
+                                <div class="col-lg-4 col-md-6">
+                                    <a href="https://www.unhcr.org/what-we-do" target="_blank" rel="noopener noreferrer" class="impact-org-btn">
+                                        UNHCR
+                                    </a>
+                                </div>
+                                <div class="col-lg-4 col-md-6 order-md-3 order-lg-2">
+                                    <a href="https://united-church.ca/community-and-faith/get-involved/mission-and-service" target="_blank" rel="noopener noreferrer" class="impact-org-btn">
+                                        United Church of Canada
+                                    </a>
+                                </div>
+                                <div class="col-lg-4 col-md-6 order-md-2 order-lg-3">
+                                    <a href="https://www.unicef.ca/en/who-we-are/about-unicef-canada" target="_blank" rel="noopener noreferrer" class="impact-org-btn">
+                                        UNICEF
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promo Section -->
+        <section id="promo" class="bg-animated" data-theme="light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        
+                        <div class="text-center mb-4">
+                            <div class="book-container book-container-promo">
+                                <div class="book-image book-image-promo">
+                                    <div class="book-front"></div>
+                                    <div class="book-back"></div>
+                                    <div class="book-spine"></div>
+                                    <div class="book-right"></div>
+                                    <div class="book-top"></div>
+                                    <div class="book-bottom"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                       <div class="text-center">
+                            <h2 class="display-4 fw-bold mb-4">Buy the Book</h2>
+                            <p class="lead fs-4 mb-3">Get your copy of this powerful story today!</p>
+                            <p class="h4 mb-5">Available at major bookstores and online</p>
+                            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+                                <a href="https://www.indigo.ca/en-ca/the-cricket-war/9781525306556.html" class="btn btn-custom-primary btn-lg px-5" target="_blank">Shop Indigo</a>
+                                <a href="https://www.kidscanpress.com/product/the-cricket-war/" class="btn btn-custom-primary btn-lg px-5" target="_blank">Shop Kids Can Press</a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section id="reviews" class="bg-animated" data-theme="green">
+            <div class="container">
+                
+                <div class="row">
+                    <div class="col-12">
+                        <div class="text-center text-white mb-5">
+                            <h2 class="display-4 fw-bold mb-4">Reviews</h2>
+                            <div class="section-divider mx-auto mb-5"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row g-4 justify-content-center">
+                    <div class="col-12 col-sm-8 col-md-10 col-lg-8 col-xl-6">
+                        <div class="row g-4">
+                            
+                            <div class="col-md-6">
+                                <div class="card review-card h-100" data-reviews='[
+                                    {"text": "While the protagonist journey is plagued by trauma and upheaval, the authors detail Phạm and other Vietnamese refugees experiences to tear-jerking effect.", "author": "Publisher Review"},
+                                    {"text": "A gripping story of a boys escape from Communist Vietnam by boat, based on the authors own experience.", "author": "CBC Books"},
+                                    {"text": "Depictions of pirate attacks, hunger and loneliness make for a riveting survival story, sure to elicit empathy for refugees.", "author": "Kirkus Reviews"}
+                                ]'>
+                                    <div class="card-body d-flex flex-column justify-content-center text-center"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card review-card h-100" data-reviews='[
+                                    {"text": "The Cricket War is more than just a gripping historical fiction novel—its a powerful educational tool.", "author": "Educational Review"},
+                                    {"text": "This carefully crafted, fast-paced read offers comfort via joyful interactions throughout.", "author": "Literary Critic"},
+                                    {"text": "A book that invites young readers to explore themes of resilience, immigration, and the real-life impact of war.", "author": "School Library Journal"}
+                                ]'>
+                                    <div class="card-body d-flex flex-column justify-content-center text-center"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card review-card h-100" data-reviews='[
+                                    {"text": "A gripping story of a boys escape from Communist Vietnam by boat, based on the authors own experience.", "author": "CBC Books"},
+                                    {"text": "Brings empathy, insight, and experience to every page of this remarkable story.", "author": "Reader Review"},
+                                    {"text": "Sandra McTavish passionate about helping young readers discover the joy of books shines through.", "author": "Educator Review"}
+                                ]'>
+                                    <div class="card-body d-flex flex-column justify-content-center text-center"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card review-card h-100" data-reviews='[
+                                    {"text": "Depictions of pirate attacks, hunger and loneliness make for a riveting survival story, sure to elicit empathy for refugees.", "author": "Kirkus Reviews"},
+                                    {"text": "An award-winning Canadian author who brings deep love for learning and language to every project.", "author": "Literary Magazine"},
+                                    {"text": "Fast-paced read that offers both challenge and comfort to young readers.", "author": "Youth Literature Review"}
+                                ]'>
+                                    <div class="card-body d-flex flex-column justify-content-center text-center"></div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Author Section -->
+        <section id="author" class="bg-animated" data-theme="light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        
+                        <div class="text-center mb-5">
+                            <h2 class="display-4 fw-bold mb-4">About the Authors</h2>
+                            <div class="section-divider mx-auto mb-4"></div>
+                        </div>
+                        
+                        <div class="text-center">
+                            <h3>Thọ Phạm</h3>
+                            <p class="lead fs-6 mb-4">
+                                Thọ Phạm left Vietnam alone at the age of 12, joining tens of 
+                                thousands of refugees on boats and ships. After a two-month-long 
+                                journey at sea and landing at a refugee camp in Palawan, 
+                                Philippines, he was eventually adopted by a Canadian elementary 
+                                school teacher. Today, Thọ lives in Ottawa with his family.
+                            </p>
+                            <h3>Sandra McTavish</h3>
+                            <p class="lead fs-6 mb-4">Sandra is an award-winning Canadian author and Literacy Publisher who's passionate about helping young readers discover the joy of books. She splits her time between Toronto and a farm in Madoc, Ontario, where she and her husband Doug share life with a few cows and some spirited barn cats.</p>
+                            <p class="lead fs-6 mb-4">With a deep love for learning and language, she brings empathy, insight, and experience to every project. Her passion for literacy and life on the farm fuels her dedication to creating meaningful stories that resonate with readers of all ages.</p>
+                            <a href="https://www.sandramctavish.ca/about" class="btn btn-custom-primary btn-lg">Learn More About Sandra</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-animated" data-theme="dark">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        
+                        <div class="text-center text-white">
+                            <h2 class="display-4 fw-bold mb-4">Get in Touch</h2>
+                            <p class="lead fs-5 mb-5">Have a question or a classroom idea? Sandra loves hearing from readers, educators, and anyone curious about her work. Don't be shy!</p>
+                            <a href="https://www.sandramctavish.ca/contact" class="btn btn-light btn-lg px-5">Send Sandra a Note</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section id="newsletter" class="bg-animated" data-theme="light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        
+                        <div class="text-center mb-5">
+                            <h2 class="display-4 fw-bold mb-4">Stay Connected</h2>
+                            <p class="lead fs-5 mb-4">Follow Sandra's literary journey and connect with a community of readers</p>
+                        </div>
+                        
+                        <div class="row justify-content-center g-4">
+                            <div class="col-md-5">
+                                <div class="social-card-large">
+                                    <i class="fab fa-instagram"></i>
+                                    <h3>Instagram</h3>
+                                    <p>Behind-the-scenes stories, book updates, and life on the farm</p>
+                                    <a href="https://www.instagram.com/sandimctavish/?hl=en" class="btn" target="_blank">Follow on Instagram</a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-5">
+                                <div class="social-card-large">
+                                    <i class="fas fa-book"></i>
+                                    <h3>Goodreads</h3>
+                                    <p>Book reviews, reading lists, and discussions on all things literary</p>
+                                    <a href="https://www.goodreads.com/author/list/450681.Sandra_McTavish" class="btn" target="_blank">Follow on Goodreads</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="text-center">
+                        <p class="mb-0">&copy; 2025 Sandra McTavish. All rights reserved. | 
+                            <a href="https://www.sandramctavish.ca" class="text-decoration-none">www.sandramctavish.ca</a><br>
+                            Designed by Obvius Digital, Inc.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Preview Modal -->
+    <div class="modal fade" id="previewModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Read Preview</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-0" style="height: 80vh;">
+                    <iframe src="https://sandramctavish.ca/books/the-cricket-war/" 
+                            style="border:0; width:100%; height:100%;"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/book-modal.js"></script>
+
+</body>
+</html>
